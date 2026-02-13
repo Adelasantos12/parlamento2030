@@ -9,7 +9,7 @@
               En cumplimiento con lo establecido en el artículo 22.2 de la Ley
               de Servicios de la Sociedad de la Información y del Comercio
               Electrónico (LSSI) y en adecuación con la Directiva Europea
-              2009/136/CE, Political Watch le informa de que este sitio web hace
+              2009/136/CE, el equipo responsable de Parlamento 2030 le informa de que este sitio web hace
               uso de cookies.
             </p>
             <p>
@@ -47,7 +47,7 @@
               Si comparte contenido de este sitio web mediante redes sociales
               como Facebook y Twitter, es posible que reciba cookies de dichos
               sitios web. Los ajustes de las cookies de terceros no están bajo
-              el control de Political Watch, por lo que le sugerimos que
+              el control del equipo responsable de Parlamento 2030, por lo que le sugerimos que
               compruebe los sitios web de terceros para obtener más información
               sobre sus cookies y cómo gestionarlas.
             </p>

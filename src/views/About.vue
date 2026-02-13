@@ -36,7 +36,7 @@
             Desde agosto de 2019, Parlamento 2030 cuenta con el apoyo técnico y
             financiero del Ministerio de Asuntos Exteriores, Unión Europea y
             Cooperación del Gobierno de España, a través de un convenio de
-            colaboración entre Political Watch y la Secretaría de Estado de
+            colaboración entre el equipo impulsor de Parlamento 2030 y la Secretaría de Estado de
             Cooperación Internacional. Parlamento 2030 fue incluída en el Plan
             de Acción para la Implementación de la Agenda 2030, presentado por
             el Gobierno de España ante Naciones Unidas en 2018.
@@ -90,9 +90,7 @@
           <h4>¿Quiénes somos?</h4>
           <p>
             Parlamento 2030 es un proyecto de
-            <a href="http://politicalwatch.es" target="_blank"
-              >Political Watch</a
-            >, un think and do tank español. Nuestra misión es generar, allí
+            <span>el equipo impulsor de Parlamento 2030</span>, un think and do tank español. Nuestra misión es generar, allí
             donde trabajamos, unas condiciones favorables para el diseño,
             adopción e implementación de políticas públicas que promuevan una
             sociedad más justa, equitativa y sostenible. Desarrollamos
@@ -110,7 +108,7 @@
             >, una herramienta digital implementada en España desde 2015, que
             monitoriza toda la actividad parlamentaria de 22 temáticas
             relacionadas con la lucha contra la pobreza y la desigualdad. QHLD
-            es otro innovador proyecto de Political Watch que genera datos
+            es otro proyecto innovador del ecosistema Parlamento 2030 que genera datos
             abiertos y fomenta la transparencia, el acceso a información y la
             rendición de cuentas política a través de la monitorización
             parlamentaria de más de 20 temáticas estratégicamente seleccionadas,

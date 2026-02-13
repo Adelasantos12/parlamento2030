@@ -72,7 +72,7 @@
             Diputados, así como a la dedicación que implica su elaboración. Los
             pesos, que son una adaptación de los planteados por el
             <a
-              href="https://politicalwatch.es/documentos/Capacidad-Congreso-Diputados-para-impulsar-Coherencia-de-Politicas-CIECODE.pdf"
+              href="https://parlamento2030.es"
               target="_blank"
               >proyecto AVIZOR</a
             >, van desde el 0.1 al 40.0 y son los siguientes:
