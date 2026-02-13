@@ -19,12 +19,11 @@
               /></a>
             </div>
             <div class="o-grid__col u-5@sm">
-              <a href="http://politicalwatch.es" target="_blank"
-                ><img
-                  src="/img/logo-politicalwatch.png"
-                  class="big"
-                  alt="Logo de Political Watch"
-              /></a>
+              <img
+                src="/img/logo-politicalwatch.png"
+                class="big"
+                alt="Logo del proyecto"
+              />
             </div>
           </div>
         </div>
@@ -42,27 +41,16 @@
             >Huella</router-link
           >
           <br />
-          <Icon icon="mdi:github" class="c-icon--secondary-dark" />&nbsp;<a
+          <Icon icon="mdi:email" class="c-icon--secondary-dark" />&nbsp;<span
             class="u-color-secondary-dark u-text-tbody2"
-            href="http://github.com/politicalwatch/"
-            title="github.com/politicalwatch"
-            target="_blank"
-            >Consulta nuestro código en Github</a
-          >
-          <br />
-          <Icon icon="mdi:email" class="c-icon--secondary-dark" />&nbsp;<a
-            class="u-color-secondary-dark u-text-tbody2"
-            href="mailto:parlamento2030@politicalwatch.es"
-            title="parlamento2030@politicalwatch.es"
-            target="_blank"
-            >Escribe a parlamento2030@politicalwatch.es</a
+            >Contacto: Adela Santos</span
           >
         </div>
       </div>
       <div class="o-grid">
         <div class="o-grid__col u-12@sm u-margin-top-4">
           <p class="u-color-secondary-dark u-text-tbody2">
-            &copy; 2018-{{ new Date().getFullYear() }} Political Watch -
+            &copy; 2018-{{ new Date().getFullYear() }} Parlamento 2030 -
             <router-link
               :to="{ name: 'legalnotice' }"
               class="u-color-secondary-dark"
@@ -115,41 +103,13 @@
 <script setup>
 import VueCookieAcceptDecline from 'vue-cookie-accept-decline';
 import 'vue-cookie-accept-decline/dist/vue-cookie-accept-decline.css';
-import { addGtag, consent } from 'vue-gtag';
 import { Icon } from '@iconify/vue';
 
-const cookieStatus = (val) => {
-  // console.log('Cookie status: ' + val);
-  if (val === 'decline' || val == null) {
-    consent('default', {
-      ad_storage: 'denied',
-      analytics_storage: 'denied',
-    });
-  } else if (val === 'accept') {
-    addGtag().then(() => {
-      consent('update', {
-        ad_storage: 'granted',
-        analytics_storage: 'granted',
-      });
-    });
-  }
-};
+const cookieStatus = () => {};
 
-const cookieClickedAccept = () => {
-  addGtag().then(() => {
-    consent('update', {
-      ad_storage: 'granted',
-      analytics_storage: 'granted',
-    });
-  });
-};
+const cookieClickedAccept = () => {};
 
-const cookieClickedDecline = () => {
-  consent('default', {
-    ad_storage: 'denied',
-    analytics_storage: 'denied',
-  });
-};
+const cookieClickedDecline = () => {};
 </script>
 
 <style scoped lang="scss"></style>

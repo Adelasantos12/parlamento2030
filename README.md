@@ -8,7 +8,7 @@ NodeJS > 10.0
 ## Setup
 
 ```
-git clone https://github.com/politicalwatch/parlamento2030.es.git
+git clone https://github.com/adelasantos/parlamento2030.es.git
 cd parlamento2030.es
 npm install
 cp src/config/index.js.example src/config/index.js

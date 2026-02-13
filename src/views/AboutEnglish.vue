@@ -37,7 +37,7 @@
             Since August, 2019, Parlamento 2030 counts with the technic and
             financial support of the Ministry of Foreign Affairs, European Union
             and Cooperation from the Spanish government, throughout a
-            collaboration agreement between Political Watch and the Strate
+            collaboration agreement between the Parlamento 2030 team and the Strate
             secretary of International Cooperation. Parlamento 2030 was included
             in the Action Plan for the implementation of the 2030 Agenda,
             presented by the Spanish Government in the United Nation in 2018.
@@ -89,9 +89,7 @@
           <h4>Who we are?</h4>
           <p>
             Parliament 2030 is a project of
-            <a href="http://politicalwatch.es" target="_blank"
-              >Political Watch</a
-            >, a Spanish think and tank. Our mission is to create, wherever we
+            <span>the Parlamento 2030 team</span>, a Spanish think and tank. Our mission is to create, wherever we
             work, favourable conditions for the design, adoption and
             implementation of public policies that promote a more just,
             equitable and sustainable society. We develop innovative
@@ -110,7 +108,7 @@
             monitors all parliamentarian activity in 22 selected topics related
             with the fight against poverty and inequality. TiPi (which stands
             for Transparency + Information + Participation + Influence) is
-            another Political Watch’s innovative project that generates
+            another innovative Parlamento 2030 ecosystem project that generates
             open-data and promotes transparency, access to information, and
             political accountability by allowing the monitoring of all
             parliamentarian activity related to the fight against poverty and

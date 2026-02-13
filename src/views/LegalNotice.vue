@@ -5,7 +5,7 @@
       <div class="o-grid">
         <div class="o-grid__col u-8@sm u-offset-2@sm">
           <p>
-            Parlamento 2030 es un proyecto de Political Watch que a, su vez,
+            Parlamento 2030 es un proyecto del equipo responsable de esta plataforma que, a su vez,
             forma parte de la Fundación Salvador Soler (en adelante FSS).
           </p>
           <p>
