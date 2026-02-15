@@ -1,11 +1,11 @@
 <template>
   <div>
     <div id="legal-notice" class="o-container o-section u-margin-bottom-10">
-      <tipi-header title="Aviso legal" />
+      <byeasy-header title="Aviso legal" />
       <div class="o-grid">
         <div class="o-grid__col u-8@sm u-offset-2@sm">
           <p>
-            Parlamento 2030 es un proyecto del equipo responsable de esta plataforma que, a su vez,
+            ByEasy es un proyecto del equipo responsable de esta plataforma que, a su vez,
             forma parte de la Fundación Salvador Soler (en adelante FSS).
           </p>
           <p>
@@ -142,7 +142,7 @@ Email: coordinacion@unmundosalvadorsoler.org
             >Jurisdicción y legislación aplicable
           </h3>
           <p>
-            Las presentes Condiciones se regirán por la legislación española. En
+            Las presentes Condiciones se regirán por la legislacióna. En
             caso de cualquier discrepancia las partes se someten a la
             jurisdicción de los Juzgados y Tribunales de Madrid con expresa
             renuncia a cualquier otro fuero que pudiera corresponderles, salvo
@@ -155,7 +155,7 @@ Email: coordinacion@unmundosalvadorsoler.org
 </template>
 
 <script setup>
-import { TipiHeader } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader } from '@/byeasy-uikit';
 </script>
 
 <style scoped lang="scss"></style>

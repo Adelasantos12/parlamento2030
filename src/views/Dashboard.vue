@@ -1,9 +1,9 @@
 <template>
   <div>
     <div id="dashboard" class="o-container o-section u-margin-bottom-10">
-      <tipi-header
+      <byeasy-header
         :title="'Métricas'"
-        :subtitle="'Elige un Objetivo de Desarrollo Sostenible o profundiza en sus Metas y descubre cuánto de la Agenda 2030 se está tratando en el Congreso de los Diputados'"
+        :subtitle="'Elige un Objetivo de Desarrollo Sostenible o profundiza en sus Metas y descubre cuánto de la Agenda 2030 se está tratando en el Parlamento'"
       />
       <div class="o-grid u-margin-bottom-4">
         <div class="o-grid__col u-12">
@@ -82,7 +82,7 @@
               </p>
             </div>
             <div class="o-grid__col u-4@sm u-text-right">
-              <tipi-two-circles
+              <byeasy-two-circles
                 :selection="data.selection"
                 :topic="data.topic"
                 :styles="styles"
@@ -101,12 +101,12 @@
               class="o-grid__col u-6@sm"
               v-if="data.parliamentarygroups && data.parliamentarygroups.length"
             >
-              <tipi-message type="info" v-if="data.isSelected" icon
+              <byeasy-message type="info" v-if="data.isSelected" icon
                 >Ránking de los grupos que más iniciativas presentan
                 relacionadas con
-                <strong>{{ data.selection.selected._id }}</strong></tipi-message
+                <strong>{{ data.selection.selected._id }}</strong></byeasy-message
               >
-              <tipi-text
+              <byeasy-text
                 meta="Grupos parlamentarios más activos"
                 :value="
                   data.parliamentarygroups.map(
@@ -124,12 +124,12 @@
               class="o-grid__col u-6@sm"
               v-if="data.places && data.places.length"
             >
-              <tipi-message type="info" v-if="data.isSelected" icon
+              <byeasy-message type="info" v-if="data.isSelected" icon
                 >Descubre cuáles son los lugares más habituales en los que se
                 tramitan las iniciativas relacionadas con
-                <strong>{{ data.selection.selected._id }}</strong></tipi-message
+                <strong>{{ data.selection.selected._id }}</strong></byeasy-message
               >
-              <tipi-text
+              <byeasy-text
                 meta="¿Dónde se tramitan las iniciativas?"
                 :value="
                   data.places.map(
@@ -151,11 +151,11 @@
 <script setup>
 import { ref, onMounted, watch } from 'vue';
 import {
-  TipiHeader,
-  TipiMessage,
-  TipiTwoCircles,
-  TipiText,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyHeader,
+  ByEasyMessage,
+  ByEasyTwoCircles,
+  ByEasyText,
+} from '@/byeasy-uikit';
 import Multiselect from 'vue-multiselect';
 
 import api from '@/api';

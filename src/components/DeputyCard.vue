@@ -43,7 +43,7 @@
 <script setup>
 import { Icon } from '@iconify/vue';
 
-import { PartyLogoIcon } from '@politicalwatch/tipi-uikit';
+import { PartyLogoIcon } from '@/byeasy-uikit';
 import Footprint from '@/components/Footprint.vue';
 
 const { deputy, layout, footprint } = defineProps({

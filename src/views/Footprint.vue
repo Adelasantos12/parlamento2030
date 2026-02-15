@@ -1,30 +1,30 @@
 <template>
   <div>
     <div id="footprint" class="o-container o-section u-margin-bottom-10">
-      <tipi-header title="Huella parlamentaria" />
+      <byeasy-header title="Huella parlamentaria" />
       <div class="o-grid">
         <div class="o-grid__col u-12 u-8@sm">
           <p class="u-uppercase">
-            Es un indicador basado en el volumen de actividad de cada diputado o
-            diputada, en su capacidad para sacar adelante propuestas y en su
+            Es un indicador basado en el volumen de actividad de cada parlamentario o
+            parlamentaria, en su capacidad para sacar adelante propuestas y en su
             grado de accesibilidad ante la ciudadanía.
           </p>
           <h2>El algoritmo</h2>
           <p>
             El indicador de Huella parlamentaria está construido en base a
             diferentes variables que permiten medir y comparar la actividad e
-            influencia de los diputados y diputadas tanto a nivel general como
+            influencia de los parlamentarios y parlamentarias tanto a nivel general como
             en los diferentes
             <router-link :to="{ name: 'ods' }">ODS</router-link> a los que da
-            seguimiento Parlamento 2030.
+            seguimiento ByEasy.
           </p>
           <p>
             Se trata de un indicador acumulado, que se actualiza semanalmente
-            (todos los domingos) para cada uno de los miembros del Congreso de
-            los Diputados y además para cada una de las temáticas.
+            (todos los domingos) para cada uno de los miembros del Parlamento
+            y además para cada una de las temáticas.
           </p>
           <p>
-            El indicador se calcula, para cada diputado o diputada, a partir de
+            El indicador se calcula, para cada parlamentario o parlamentaria, a partir de
             las siguientes variables:
           </p>
           <ul>
@@ -34,7 +34,7 @@
             </li>
             <li>
               Número de Proposiciones de Ley y Proposiciones No de Ley aprobadas
-              de entre las presentadas por cada miembro del Congreso en cada
+              de entre las presentadas por cada parlamentario o parlamentaria en cada
               temática.
             </li>
             <li>
@@ -49,12 +49,12 @@
           <p>A partir de esas variables se pretende medir:</p>
           <ul>
             <li>
-              El volumen de actividad de cada diputado o diputada y su
+              El volumen de actividad de cada parlamentario o parlamentaria y su
               efectividad en cuanto a la aprobación de las iniciativas.
             </li>
-            <li>La accesibilidad de los y las diputadas ante la ciudadanía.</li>
+            <li>La accesibilidad de los y las parlamentarias ante la ciudadanía.</li>
             <li>
-              La constancia del diputado o diputada en el debate parlamentario.
+              La constancia del parlamentario o parlamentaria en el debate parlamentario.
             </li>
           </ul>
           <p>Para calcular la Huella se han definido 3 fases diferenciadas:</p>
@@ -65,16 +65,16 @@
           <p>
             En esta primera fase, se toma el total de iniciativas presentadas
             (menos las retiradas y las no admitidas a trámite) por cada
-            diputado/a y además para cada una de las temáticas. Esta cantidad se
+            parlamentario/a y además para cada una de las temáticas. Esta cantidad se
             pondera en función de los tipos de iniciativas presentadas. Cada
             tipo de iniciativa tiene un peso diferente en función de su
-            relevancia política dentro de la actividad del Congreso de los
-            Diputados, así como a la dedicación que implica su elaboración. Los
+            relevancia política dentro de la actividad del Parlamento,
+            así como a la dedicación que implica su elaboración. Los
             pesos, que son una adaptación de los planteados por el
             <a
-              href="https://parlamento2030.es"
+              href="https://byeasy.app"
               target="_blank"
-              >proyecto AVIZOR</a
+              >proyectos previos</a
             >, van desde el 0.1 al 40.0 y son los siguientes:
           </p>
           <responsive-table :columns="weights.columns" :rows="weights.rows" />
@@ -82,13 +82,13 @@
           <div class="example">
             <h5 class="u-uppercase">Ejemplo</h5>
             <p>
-              Así al aplicar este primer cálculo, una diputada obtendría una
+              Así al aplicar este primer cálculo, una parlamentaria obtendría una
               Huella parlamentaria de 191 tras haber presentado las siguientes
               iniciativas:
             </p>
             <ul>
               <li>3 preguntas orales en el pleno.</li>
-              <li>10 preguntas al Gobierno para respuesta escrita.</li>
+              <li>10 preguntas al Ejecutivo para respuesta escrita.</li>
               <li>2 Proposiciones no de Ley en Comisión.</li>
               <li>1 Proposición de Ley de Grupos Parlamentarios.</li>
             </ul>
@@ -97,7 +97,7 @@
           <p>
             El siguiente paso es valorar la efectividad, para lo que se revisa
             cuántas de las Proposiciones No de Ley y las Proposiciones de Ley
-            presentadas por el diputado/a analizado han sido aprobadas. Cada una
+            presentadas por el parlamentario/a analizado han sido aprobadas. Cada una
             de ellas recibe una puntuación extra en base a los siguientes
             cálculos:
           </p>
@@ -107,7 +107,7 @@
           <div class="example">
             <h5 class="u-uppercase">Ejemplo</h5>
             <p>
-              Así, la diputada obtendría 25 puntos extra y su Huella se elevaría
+              Así, la parlamentaria obtendría 25 puntos extra y su Huella se elevaría
               a 271, si tuviera:
             </p>
             <ul>
@@ -119,7 +119,7 @@
           <p>
             Si el resultado del cálculo de la Fase 1 es mayor que cero, se
             procede a las Fases 2 y 3. En cambio, si este valor es de 0, se
-            entiende que el diputado o diputada no cuenta aún con actividad
+            entiende que el parlamentario o parlamentaria no cuenta aún con actividad
             parlamentaria y por tanto su Huella es de cero. En este sentido, las
             variables de las fases 2 y 3 están condicionadas a que exista una
             actividad parlamentaria ya en marcha.
@@ -158,7 +158,7 @@
           <div class="example">
             <h5 class="u-uppercase">Ejemplo</h5>
             <p>
-              La huella de la diputada anterior ascendería a 351 si tuviera
+              La huella de la parlamentaria anterior ascendería a 351 si tuviera
               tanto una cuenta de Twitter como un correo electrónico público.
             </p>
           </div>
@@ -166,13 +166,13 @@
           <h3>Fase 3: Tiempo de inactividad</h3>
           <p>
             El último paso antes de obtener el puntaje final de la Huella es
-            verificar el tiempo de inactividad de cada uno de los diputados y
-            diputadas en cada una de las temáticas. Se entiende por inactividad
+            verificar el tiempo de inactividad de cada uno de los parlamentarios y
+            parlamentarias en cada una de las temáticas. Se entiende por inactividad
             el periodo en el cual no se ha presentado ningún tipo de iniciativa.
           </p>
           <p>
-            En función de la cantidad de meses que lleve inactivo el diputado o
-            diputada, se le penalizará con una reducción en su puntuación total
+            En función de la cantidad de meses que lleve inactivo el parlamentario o
+            parlamentaria, se le penalizará con una reducción en su puntuación total
             de entre el 10 y el 50%, de acuerdo a las siguientes condiciones:
           </p>
           <ul>
@@ -186,7 +186,7 @@
           <div class="example">
             <h5 class="u-uppercase">Ejemplo</h5>
             <p>
-              Finalmente, suponiendo que la diputada llevara inactiva 7 meses,
+              Finalmente, suponiendo que la parlamentaria llevara inactiva 7 meses,
               su Huella parlamentaria pasaría de 351 a 263.25.
             </p>
           </div>
@@ -197,27 +197,27 @@
 </template>
 
 <script setup>
-import { TipiHeader } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader } from '@/byeasy-uikit';
 import ResponsiveTable from '@/components/ResponsiveTable.vue';
 
 const weights = {
   columns: ['Categoría', 'Subcategoría', 'Peso'],
   rows: [
     ['Iniciativas de Control', 'Pregunta oral en Pleno', '10'],
-    ['Iniciativas de Control', 'Pregunta oral al Gobierno en Comisión', '10'],
+    ['Iniciativas de Control', 'Pregunta oral al Ejecutivo en Comisión', '10'],
     [
       'Iniciativas de Control',
-      'Pregunta al Gobierno con respuesta escrita',
+      'Pregunta al Ejecutivo con respuesta escrita',
       '0.1',
     ],
     [
       'Iniciativas de Control',
-      'Comparecencia del Gobierno en Comisión (art. 44)',
+      'Comparecencia del Ejecutivo en Comisión',
       '4',
     ],
     [
       'Iniciativas de Control',
-      'Comparecendia del Gobierno en Comisión (arts. 202 y 203)',
+      'Comparecencia del Ejecutivo en Comisión (especial)',
       '4',
     ],
     [
@@ -234,15 +234,15 @@ const weights = {
     ['Iniciativas de Control', 'Moción de censura', '10'],
     ['Iniciativas de Control', 'Interpelación urgente', '4'],
     ['Iniciativas de Control', 'Interpelación ordinaria', '4'],
-    ['Iniciativas de Control', 'Pregunta oral a la Corporación RTVE', '10'],
+    ['Iniciativas de Control', 'Pregunta oral a los medios públicos', '10'],
     [
       'Iniciativas de Control',
-      'Pregunta a la Corporación RTVE con respuesta escrita',
+      'Pregunta a los medios públicos con respuesta escrita',
       '0.1',
     ],
     [
       'Iniciativas de Control',
-      'Solicitud de informe a la Administración del Estado (art. 7)',
+      'Solicitud de informe a la Administración Pública (art. 7)',
       '4',
     ],
     [
@@ -252,7 +252,7 @@ const weights = {
     ],
     [
       'Iniciativas de Control',
-      'Solicitud de informe a la Administración del Estado (art. 44)',
+      'Solicitud de informe a la Administración Pública (art. 44)',
       '4',
     ],
     [
@@ -275,10 +275,10 @@ const weights = {
     ],
     [
       'Iniciativas de legislativas',
-      'Proposición de ley de Grupos Parlamentarios del Congreso',
+      'Proposición de ley de Grupos Parlamentarios',
       '80',
     ],
-    ['Iniciativas de legislativas', 'Proposición de ley de Diputados', '80'],
+    ['Iniciativas de legislativas', 'Proposición de ley de parlamentarios', '80'],
     ['Iniciativas de legislativas', 'Proyecto de reforma Constitucional', '80'],
     [
       'Iniciativas de legislativas',
@@ -287,7 +287,7 @@ const weights = {
     ],
     [
       'Iniciativas de legislativas',
-      'Proposición de reforma constitucional de Comunidades Autónomas',
+      'Proposición de reforma constitucional de entidades regionales',
       '80',
     ],
   ],
@@ -309,13 +309,13 @@ const details = {
     ],
     [
       'Iniciativas legislativas',
-      'Aprobación de Proposición de ley de Grupos Parlamentarios del Congreso',
+      'Aprobación de Proposición de ley de Grupos Parlamentarios',
       '60 puntos extra',
       '75% adicional sobre el peso de la iniciativa',
     ],
     [
-      'Iniciativas legislativaS',
-      'Aprobación de Proposición de ley de Diputados',
+      'Iniciativas legislativas',
+      'Aprobación de Proposición de ley de parlamentarios',
       '60 puntos extra',
       '75% adicional sobre el peso de la iniciativa',
     ],

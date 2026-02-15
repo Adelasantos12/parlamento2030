@@ -1,6 +1,6 @@
 <template>
   <div v-if="deputy" id="deputy" class="u-margin-bottom-10">
-    <tipi-deputy
+    <byeasy-deputy
       v-if="deputy"
       :deputy="deputy"
       :parliamentaryGroup="parliamentarygroup"
@@ -20,17 +20,17 @@
         }}</a
       >
       <div class="u-margin-top-2">
-        <tipi-congress-link
+        <byeasy-congress-link
           v-if="deputy.hasOwnProperty('url')"
           :url="deputy.url"
-        ></tipi-congress-link>
+        ></byeasy-congress-link>
       </div>
-    </tipi-deputy>
+    </byeasy-deputy>
 
     <div class="o-container" v-if="!deputy.active">
-      <tipi-message type="info" icon>
-        Causó baja en el Congreso de los Diputados
-      </tipi-message>
+      <byeasy-message type="info" icon>
+        Causó baja en el Parlamento
+      </byeasy-message>
     </div>
     <div class="o-container o-section">
       <h4 class="u-margin-bottom-4">Huella parlamentaria</h4>
@@ -48,17 +48,17 @@
       class="o-container o-section"
     >
       <h4 class="u-margin-bottom-4">Últimas iniciativas</h4>
-      <tipi-results
+      <byeasy-results
         layout="tiny"
         :initiatives="latestInitiatives"
         :topicsStyles="styles.topics"
       />
     </div>
     <div class="o-container" v-else>
-      <tipi-message type="info" icon>
+      <byeasy-message type="info" icon>
         Sin actividad parlamentaria relacionada con la Agenda 2030 en esta
         legislatura
-      </tipi-message>
+      </byeasy-message>
     </div>
 
     <AlertBlock
@@ -69,7 +69,7 @@
     />
   </div>
   <div v-else class="o-container o-section u-margin-bottom-10">
-    <tipi-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
+    <byeasy-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
   </div>
 </template>
 
@@ -79,12 +79,12 @@ import { useRoute, useRouter } from 'vue-router';
 import { useSeoMeta } from '@unhead/vue';
 import { Icon } from '@iconify/vue';
 import {
-  TipiCongressLink,
-  TipiDeputy,
-  TipiMessage,
-  TipiResults,
-  TipiLoader,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyCongressLink,
+  ByEasyDeputy,
+  ByEasyMessage,
+  ByEasyResults,
+  ByEasyLoader,
+} from '@/byeasy-uikit';
 
 import api from '@/api';
 import config from '@/config';
@@ -107,8 +107,8 @@ const styles = config.STYLES;
 
 const headTitle = computed(() => {
   return deputy.value
-    ? `${deputy.value.name} - Parlamento2030`
-    : 'Parlamento2030';
+    ? `${deputy.value.name} - ByEasy`
+    : 'ByEasy';
 });
 
 const footprintByTopics = computed(() => {

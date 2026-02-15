@@ -4,7 +4,7 @@
     id="group"
     class="o-container o-section u-margin-bottom-10"
   >
-    <tipi-header v-if="parliamentarygroup" :title="parliamentarygroup.name" />
+    <byeasy-header v-if="parliamentarygroup" :title="parliamentarygroup.name" />
 
     <div class="o-container o-zection u-margin-top-8 u-margin-bottom-4">
       <SdgBarchartFootprint
@@ -22,17 +22,17 @@
       class="o-container o-section u-margin-bottom-4"
     >
       <h4 class="u-margin-bottom-4">Últimas iniciativas</h4>
-      <tipi-results
+      <byeasy-results
         layout="tiny"
         :initiatives="latestInitiatives"
         :topicsStyles="topicsStyles"
       />
     </div>
     <div class="o-container o-section" v-else>
-      <tipi-message type="info" icon>
+      <byeasy-message type="info" icon>
         Sin actividad parlamentaria relacionada con la Agenda 2030 en esta
         legislatura
-      </tipi-message>
+      </byeasy-message>
     </div>
 
     <AlertBlock
@@ -43,10 +43,10 @@
     />
 
     <div class="o-container o-section">
-      <h4 class="u-margin-bottom-4">Diputados/as</h4>
+      <h4 class="u-margin-bottom-4">Parlamentarios/as</h4>
       <div class="o-grid">
         <div class="o-grid__col u-12 u-4@sm">
-          <tipi-text
+          <byeasy-text
             meta=""
             :value="dividedDeputies[0]"
             type="deputy"
@@ -55,7 +55,7 @@
           />
         </div>
         <div class="o-grid__col u-12 u-4@sm">
-          <tipi-text
+          <byeasy-text
             meta=""
             :value="dividedDeputies[1]"
             type="deputy"
@@ -64,7 +64,7 @@
           />
         </div>
         <div class="o-grid__col u-12 u-4@sm">
-          <tipi-text
+          <byeasy-text
             meta=""
             :value="dividedDeputies[2]"
             type="deputy"
@@ -76,7 +76,7 @@
     </div>
   </div>
   <div v-else class="o-container o-section u-margin-bottom-10">
-    <tipi-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
+    <byeasy-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
   </div>
 </template>
 
@@ -85,12 +85,12 @@ import { ref, computed, watch, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useHead } from '@unhead/vue';
 import {
-  TipiHeader,
-  TipiMessage,
-  TipiResults,
-  TipiText,
-  TipiLoader,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyHeader,
+  ByEasyMessage,
+  ByEasyResults,
+  ByEasyText,
+  ByEasyLoader,
+} from '@/byeasy-uikit';
 
 import api from '@/api';
 import config from '@/config';
@@ -113,8 +113,8 @@ const errors = ref([]);
 
 const headTitle = computed(() => {
   return parliamentarygroup.value?.name
-    ? `${parliamentarygroup.value.name} - Parlamento2030`
-    : 'Parlamento2030';
+    ? `${parliamentarygroup.value.name} - ByEasy`
+    : 'ByEasy';
 });
 
 useHead({

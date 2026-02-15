@@ -11,7 +11,7 @@
 <script setup>
 import { computed } from 'vue';
 
-import { D3SlicesChart } from '@politicalwatch/tipi-uikit';
+import { D3SlicesChart } from '@/byeasy-uikit';
 
 const { initiative, topics, styles } = defineProps({
   initiative: {

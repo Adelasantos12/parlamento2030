@@ -1,11 +1,11 @@
 <template>
   <transition-group
     tag="div"
-    class="tipichart"
+    class="byeasychart"
     name="barfade"
     v-if="totalFootprint > 0"
   >
-    <div class="tipichart__row" v-for="d in rows" :key="d.topic">
+    <div class="byeasychart__row" v-for="d in rows" :key="d.topic">
       <router-link
         :to="{
           name: 'results',
@@ -17,19 +17,19 @@
           },
         }"
       >
-        <div class="tipichart__tooltip">
-          <div class="tipichart__tip">
+        <div class="byeasychart__tooltip">
+          <div class="byeasychart__tip">
             {{ d.topic }}
             <hr />
             {{ d.times }} huella
           </div>
         </div>
 
-        <div class="tipichart__bar">
-          <div class="tipichart__overbar" :style="d.overbarStyle"></div>
+        <div class="byeasychart__bar">
+          <div class="byeasychart__overbar" :style="d.overbarStyle"></div>
         </div>
 
-        <div class="tipichart__icon" :style="d.iconStyle"></div>
+        <div class="byeasychart__icon" :style="d.iconStyle"></div>
       </router-link>
     </div>
   </transition-group>
@@ -109,7 +109,7 @@ onMounted(() => {
 </script>
 
 <style lang="scss">
-.tipichart {
+.byeasychart {
   justify-content: center;
   &__row {
     display: inline-block;
@@ -118,7 +118,7 @@ onMounted(() => {
     padding-left: 6px;
     padding-right: 6px;
 
-    &:hover .tipichart__tooltip {
+    &:hover .byeasychart__tooltip {
       display: block;
     }
   }

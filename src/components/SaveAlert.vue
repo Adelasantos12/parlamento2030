@@ -42,7 +42,7 @@ const saveAlert = async () => {
 
   const { value: email } = await Swal.fire({
     title: 'Crea una alerta personalizada',
-    text: 'Te enviaremos un correo electrónico cada vez que haya alguna novedad en el Congreso de los Diputados relacionada con los criterios seleccionados',
+    text: 'Te enviaremos un correo electrónico cada vez que haya alguna novedad en el Parlamento relacionada con los criterios seleccionados',
     input: 'email',
     inputPlaceholder: 'nombre@dominio.com',
     showCancelButton: true,

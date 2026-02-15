@@ -5,7 +5,7 @@
   >
     <div class="o-grid">
       <div class="o-grid__col u-12 u-9@sm">
-        <p class="u-text-overline">Del Congreso a tu correo electrónico</p>
+        <p class="u-text-overline">Del Parlamento a tu correo electrónico</p>
         <p>
           <span class="u-text-subtitle">{{ text }}</span
           ><br />

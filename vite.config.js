@@ -40,7 +40,7 @@ export default defineConfig({
     preprocessorOptions: {
       scss: {
         silenceDeprecations: ['import'],
-        additionalData: `@import "@politicalwatch/tipi-uikit/src/styles/main.scss";\n@import "@/styles/_variables.scss";`,
+        additionalData: `@import "@/byeasy-uikit/styles/main.scss";\n@import "@/styles/_variables.scss";`,
       },
     },
   },

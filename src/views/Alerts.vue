@@ -1,7 +1,7 @@
 <template>
   <div>
     <div id="alerts">
-      <tipi-header title="Sistema de alertas" />
+      <byeasy-header title="Sistema de alertas" />
       <div class="container">
         <div class="row">
           <div class="col-sm-12">
@@ -57,7 +57,7 @@
 </template>
 
 <script setup>
-import { TipiHeader } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader } from '@/byeasy-uikit';
 </script>
 
 <style scoped lang="scss">

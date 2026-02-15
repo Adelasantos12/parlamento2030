@@ -9,7 +9,7 @@ const routes = [
     name: 'search',
     component: Search,
     meta: {
-      title: 'Buscar - Parlamento 2030',
+      title: 'Buscar - ByEasy',
       metaTags: [
         {
           name: 'description',
@@ -32,7 +32,7 @@ const routes = [
     name: 'results',
     component: Search,
     meta: {
-      title: 'Resultados - Parlamento 2030',
+      title: 'Resultados - ByEasy',
       metaTags: [
         {
           name: 'description',
@@ -52,7 +52,7 @@ const routes = [
     // component: Initiative,
     component: () => import('@/views/Initiative.vue'),
     meta: {
-      title: 'Iniciativa - Parlamento 2030',
+      title: 'Iniciativa - ByEasy',
       metaTags: [
         {
           name: 'description',
@@ -248,12 +248,12 @@ const routes = [
     component: () => import('@/views/Topic.vue'),
   },
   {
-    path: '/diputados',
+    path: '/parlamentarios',
     name: 'deputies',
     component: () => import('@/views/Deputies.vue'),
   },
   {
-    path: '/diputados/:id',
+    path: '/parlamentarios/:id',
     name: 'deputy',
     // component: Deputy,
     component: () => import('@/views/Deputy.vue'),
@@ -268,7 +268,7 @@ const routes = [
     path: '/scanner',
     name: 'scanner',
     beforeEnter() {
-      location.href = 'https://escaner2030.es';
+      location.href = 'https://byeasy.app/scanner';
     },
   },
   {
