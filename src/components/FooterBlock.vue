@@ -9,21 +9,7 @@
           <p class="u-text-overline">Impulsado por</p>
           <div class="o-grid">
             <div class="o-grid__col u-7@sm">
-              <a
-                href="http://www.exteriores.gob.es/Portal/es/Ministerio/SecretariosDeEstado/SecretariaDeEstadoCooperacionInternacional/Paginas/Inicio.aspx"
-                target="_blank"
-                ><img
-                  src="/img/maeuec-seci.jpg"
-                  class="big u-margin-top-3"
-                  alt="Logo de la Secretaria de Estado de Cooperación (Ministerio de Asuntos Exteriores, Unión Europea y Cooperación) del Gobierno de España"
-              /></a>
-            </div>
-            <div class="o-grid__col u-5@sm">
-              <img
-                src="/img/logo-politicalwatch.png"
-                class="big"
-                alt="Logo del proyecto"
-              />
+              <h3 class="u-margin-top-3">ByEasy</h3>
             </div>
           </div>
         </div>
@@ -50,7 +36,7 @@
       <div class="o-grid">
         <div class="o-grid__col u-12@sm u-margin-top-4">
           <p class="u-color-secondary-dark u-text-tbody2">
-            &copy; 2018-{{ new Date().getFullYear() }} Parlamento 2030 -
+            &copy; 2018-{{ new Date().getFullYear() }} ByEasy -
             <router-link
               :to="{ name: 'legalnotice' }"
               class="u-color-secondary-dark"

@@ -1,9 +1,9 @@
 <template>
   <div>
     <div id="search" class="o-container o-section u-margin-bottom-10">
-      <tipi-header
+      <byeasy-header
         :title="'Buscar'"
-        :subtitle="'Bucea en la actividad parlamentaria relacionada con los ODS con las múltiples opciones que te ofrece el buscador de Parlamento 2030'"
+        :subtitle="'Bucea en la actividad parlamentaria relacionada con los ODS con las múltiples opciones que te ofrece el buscador de ByEasy'"
       />
 
       <search-form v-model:formData="formData" @getResults="getResults" />
@@ -11,16 +11,16 @@
       <div class="o-grid o-grid--align-center u-margin-bottom-4" id="results">
         <div class="o-grid__col o-grid__col--fill">
           <h4 v-if="query_meta.page">{{ message.message }}</h4>
-          <tipi-message
+          <byeasy-message
             v-if="initiatives.length > 0 && !canDownloadCSV"
             icon
             type="info"
             >Se ha superado el número máximo de datos para
-            descargar</tipi-message
+            descargar</byeasy-message
           >
         </div>
         <div class="o-grid__col o-grid__col--right">
-          <tipi-csv-download
+          <byeasy-csv-download
             :initiatives="initiatives || []"
             :csvItems="csvItems"
             :canDownloadCSV="canDownloadCSV"
@@ -32,7 +32,7 @@
           />
         </div>
       </div>
-      <tipi-results
+      <byeasy-results
         :loadingResults="loadingResults"
         :initiatives="initiatives || []"
         :topicsStyles="topicsStyles"
@@ -49,11 +49,11 @@ import { useRoute, useRouter } from 'vue-router';
 import qs from 'qs';
 import VueScrollTo from 'vue-scrollto';
 import {
-  TipiHeader,
-  TipiCsvDownload,
-  TipiMessage,
-  TipiResults,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyHeader,
+  ByEasyCsvDownload,
+  ByEasyMessage,
+  ByEasyResults,
+} from '@/byeasy-uikit';
 
 import api from '@/api';
 import config from '@/config';

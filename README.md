@@ -1,4 +1,4 @@
-PARLAMENTO2030.ES
+ByEasy Platform
 =============
 
 ## Requirements
@@ -8,8 +8,8 @@ NodeJS > 10.0
 ## Setup
 
 ```
-git clone https://github.com/adelasantos/parlamento2030.es.git
-cd parlamento2030.es
+git clone https://github.com/politicalwatch/byeasy-platform.git
+cd byeasy-platform
 npm install
 cp src/config/index.js.example src/config/index.js
 ```

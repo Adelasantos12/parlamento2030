@@ -1,11 +1,11 @@
 <template>
   <div>
     <div id="legal-notice" class="o-container o-section u-margin-bottom-10">
-      <tipi-header title="Política de privacidad" />
+      <byeasy-header title="Política de privacidad" />
       <div class="o-grid">
         <div class="o-grid__col u-8@sm u-offset-2@sm">
           <p>
-            Parlamento 2030 es un proyecto del equipo responsable de esta plataforma que, a su vez,
+            ByEasy es un proyecto del equipo responsable de esta plataforma que, a su vez,
             forma parte de la Fundación Salvador Soler (en adelante FSS).
           </p>
           <p>
@@ -298,7 +298,7 @@ Email: coordinacion@unmundosalvadorsoler.org
 </template>
 
 <script setup>
-import { TipiHeader } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader } from '@/byeasy-uikit';
 </script>
 
 <style scoped lang="scss"></style>

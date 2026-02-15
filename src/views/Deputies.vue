@@ -1,15 +1,15 @@
 <template>
   <div id="deputies" class="o-container o-section u-margin-bottom-10">
-    <TipiHeader title="Listado de diputados" />
+    <ByEasyHeader title="Listado de parlamentarios" />
     <DeputiesForm
       :deputies="store.allDeputies"
       :groups="getGroupsLongNames"
       :ranking="getRanking"
       @setFilters="setFilters"
     />
-    <tipi-loader
+    <byeasy-loader
       v-if="store.allDeputies.length == 0"
-      title="Cargando diputados"
+      title="Cargando parlamentarios"
       subtitle="Puede llevar algun tiempo"
     />
     <CardGrid
@@ -24,7 +24,7 @@
 
 <script setup>
 import { ref, computed } from 'vue';
-import { TipiHeader, TipiLoader } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader, ByEasyLoader } from '@/byeasy-uikit';
 
 import { useParliamentStore } from '@/stores/parliament';
 import DeputiesForm from '@/components/DeputiesForm.vue';

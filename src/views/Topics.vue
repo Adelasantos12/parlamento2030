@@ -1,13 +1,13 @@
 <template>
   <div class="o-container o-section u-padding-bottom-10 u-margin-bottom-10">
-    <tipi-header title="Temáticas" />
+    <byeasy-header title="Temáticas" />
     <div class="o-grid">
       <div
         class="o-grid__col u-6 u-3@sm u-2@md"
         v-for="topic in store.allTopics"
         :key="topic.id"
       >
-        <tipi-topic-link
+        <byeasy-topic-link
           path="ods"
           :topic="topic"
           :image="topicsStyles[topic.name].image"
@@ -31,7 +31,7 @@
 </template>
 
 <script setup>
-import { TipiHeader, TipiTopicLink } from '@politicalwatch/tipi-uikit';
+import { ByEasyHeader, ByEasyTopicLink } from '@/byeasy-uikit';
 
 import config from '@/config';
 import { useParliamentStore } from '@/stores/parliament';

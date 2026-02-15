@@ -1,7 +1,7 @@
 <template>
   <div class="frequency-chart-wrapper u-relative" ref="chartWrapper">
-    <tipi-loader
-      class="custom-tipi-loader-styles"
+    <byeasy-loader
+      class="custom-byeasy-loader-styles"
       :style="{
         width: availableWidth + 'px',
         height: availableHeight + 'px',
@@ -255,7 +255,7 @@ import {
 } from 'd3';
 import vTr3nsition from './vTr3nsition.js';
 import UiSwitch from './UiSwitch.vue';
-import { TipiLoader } from '@politicalwatch/tipi-uikit';
+import { ByEasyLoader } from '@/byeasy-uikit';
 
 const router = useRouter();
 const { defaultHeight, topicsStyles, topic, dataset, aggreagatedDataset } =
@@ -633,7 +633,7 @@ const searchWeekInitiatives = (bar) => {
   margin-bottom: 1rem;
 }
 
-.custom-tipi-loader-styles {
+.custom-byeasy-loader-styles {
   position: absolute;
   top: 0;
   left: 0;

@@ -1,6 +1,6 @@
 <template>
   <div v-if="loaded">
-    <tipi-topic-card :topic="topic" :topicsStyles="styles" />
+    <byeasy-topic-card :topic="topic" :topicsStyles="styles" />
 
     <div id="topic" class="o-container o-section">
       <div class="u-margin-bottom-4">
@@ -25,7 +25,7 @@
           </h4>
         </div>
         <div class="o-grid__col u-12 u-4@sm" v-if="deputies">
-          <tipi-text
+          <byeasy-text
             meta="Diputadas/os más activas/os"
             :value="deputies"
             type="deputy"
@@ -33,7 +33,7 @@
           />
         </div>
         <div class="o-grid__col u-12 u-4@sm" v-if="parliamentarygroups">
-          <tipi-text
+          <byeasy-text
             meta="Grupos más activos"
             :value="parliamentarygroups"
             type="parliamentarygroup"
@@ -41,7 +41,7 @@
           />
         </div>
         <div class="o-grid__col u-12 u-4@sm" v-if="places">
-          <tipi-text meta="Dónde se trata más" :value="places" />
+          <byeasy-text meta="Dónde se trata más" :value="places" />
         </div>
       </div>
 
@@ -52,7 +52,7 @@
         <h4 class="u-margin-bottom-4" v-if="latestInitiatives">
           Últimas iniciativas
         </h4>
-        <tipi-results
+        <byeasy-results
           layout="tiny"
           :initiatives="latestInitiatives"
           :topicsStyles="styles"
@@ -104,7 +104,7 @@
     </div>
   </div>
   <div v-else class="o-container o-section u-margin-bottom-10">
-    <tipi-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
+    <byeasy-loader title="Cargando datos" subtitle="Puede llevar unos segundos" />
   </div>
 </template>
 
@@ -113,11 +113,11 @@ import { ref, computed, onMounted } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useHead } from '@unhead/vue';
 import {
-  TipiResults,
-  TipiTopicCard,
-  TipiText,
-  TipiLoader,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyResults,
+  ByEasyTopicCard,
+  ByEasyText,
+  ByEasyLoader,
+} from '@/byeasy-uikit';
 
 import api from '@/api';
 import config from '@/config';
@@ -145,8 +145,8 @@ const errors = ref([]);
 
 const headTitle = computed(() => {
   return topic.value?.name
-    ? `${topic.value.name} - Qué hacen los diputados`
-    : 'Qué hacen los diputados';
+    ? `${topic.value.name} - Qué hacen los parlamentarios`
+    : 'Qué hacen los parlamentarios';
 });
 
 useHead({

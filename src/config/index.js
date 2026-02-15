@@ -1,5 +1,5 @@
 export default {
-  SHORTNAME: import.meta.env.VITE_VUE_APP_SHORTNAME || 'p2030',
+  SHORTNAME: import.meta.env.VITE_VUE_APP_SHORTNAME || 'byeasy',
   URL: import.meta.env.VITE_VUE_APP_BACKEND_URL || 'http://localhost:5000',
   USE_ALERTS: import.meta.env.VITE_VUE_APP_USE_ALERTS || false,
   KNOWLEDGEBASE: import.meta.env.VITE_KNOWLEDGEBASE || 'ods',
@@ -16,7 +16,7 @@ export default {
     },
     {
       route: 'deputies',
-      name: 'Diputados',
+      name: 'Parlamentarios',
       condition: true,
     },
     {
@@ -44,28 +44,26 @@ export default {
   ],
   DISCLAIMER: {
     route: 'about-en',
-    name: '<img src="/img/uk.svg"> Learn more about this project in English',
-
+    name: 'Learn more about this project in English',
     external: false,
   },
-  LOGO: '/img/logo.png',
+  LOGO: '',
 
-  DEFAULT_PAGE_TITLE: 'Parlamento 2030',
+  DEFAULT_PAGE_TITLE: 'ByEasy',
   DEFAULT_METATAGS: [
     {
       name: 'description',
       content:
-        'Parlamento2030 es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad del Congreso de los Diputados español relacionada con los Objetivos de Desarrollo Sostenible. Diseñada para superar los retos que plantea la naturaleza transversal de la Agenda 2030, Parlamento 2030 clasifica la información relacionada con los ODS gracias a un avanzado sistema automático de etiquetado masivo. Esta innovadora tecnología permite a los usuarios navegar por la actividad parlamentaria relacionada con los ODS a través de un buscador online, abierto y gratuito. La información ofrecida es esencial de cara a la monitorización y la rendición de cuentas de la implementación de la Agenda 2030 a nivel nacional.',
+        'ByEasy es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad parlamentaria relacionada con los Objetivos de Desarrollo Sostenible. Diseñada para superar los retos que plantea la naturaleza transversal de la Agenda 2030, ByEasy clasifica la información relacionada con los ODS gracias a un avanzado sistema automático de etiquetado masivo. Esta innovadora tecnología permite a los usuarios navegar por la actividad parlamentaria relacionada con los ODS a través de un buscador online, abierto y gratuito.',
     },
     {
       name: 'keywords',
       content:
-        'transparencia, incidencia política, participación, investigación, periodismo de datos, política, españa, congreso de los diputados, monitorización parlamentaria, ods, sdg, agenda 2030, objetivos de desarrollo sostenible, sustainable development goals',
+        'transparencia, incidencia política, participación, investigación, periodismo de datos, política, parlamento, monitorización parlamentaria, ods, sdg, agenda 2030, objetivos de desarrollo sostenible, sustainable development goals',
     },
     {
       itemprop: 'image',
-      content:
-        'https://ciecode.es/assets/images/projects/parlamento2030/parlamento2030.png',
+      content: '',
     },
     {
       name: 'twitter:card',
@@ -73,29 +71,28 @@ export default {
     },
     {
       name: 'twitter:url',
-      content: 'http://parlamento2030.es',
+      content: 'http://byeasy.io',
     },
     {
       name: 'twitter:title',
-      content: 'Parlamento2030',
+      content: 'ByEasy',
     },
     {
       name: 'twitter:description',
       content:
-        'Parlamento2030 es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad del Congreso de los Diputados español relacionada con los Objetivos de Desarrollo Sostenible.Diseñada para superar los retos que plantea la naturaleza transversal de la Agenda 2030, Parlamento 2030 clasifica la información relacionada con los ODS gracias a un avanzado sistema automático de etiquetado masivo.Esta innovadora tecnología permite a los usuarios navegar por la actividad parlamentaria relacionada con los ODS a través de un buscador online, abierto y gratuito.La información ofrecida es esencial de cara a la monitorización y la rendición de cuentas de la implementación de la Agenda 2030 a nivel nacional.',
+        'ByEasy es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad parlamentaria relacionada con los Objetivos de Desarrollo Sostenible.',
     },
     {
       name: 'twitter:creator',
-      content: '@ciecode',
+      content: '@byeasy',
     },
     {
       name: 'twitter:image:src',
-      content:
-        'https://ciecode.es/assets/images/projects/parlamento2030/parlamento2030.png',
+      content: '',
     },
     {
       property: 'og:title',
-      content: 'Parlamento2030',
+      content: 'ByEasy',
     },
     {
       property: 'og:type',
@@ -103,21 +100,20 @@ export default {
     },
     {
       property: 'og:url',
-      content: 'http://www.parlamento2030.es',
+      content: 'http://www.byeasy.io',
     },
     {
       property: 'og:image',
-      content:
-        'https://ciecode.es/assets/images/projects/parlamento2030/parlamento2030.png',
+      content: '',
     },
     {
       property: 'og:description',
       content:
-        'Parlamento2030 es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad del Congreso de los Diputados español relacionada con los Objetivos de Desarrollo Sostenible. Diseñada para superar los retos que plantea la naturaleza transversal de la Agenda 2030, Parlamento 2030 clasifica la información relacionada con los ODS gracias a un avanzado sistema automático de etiquetado masivo. Esta innovadora tecnología permite a los usuarios navegar por la actividad parlamentaria relacionada con los ODS a través de un buscador online, abierto y gratuito. La información ofrecida es esencial de cara a la monitorización y la rendición de cuentas de la implementación de la Agenda 2030 a nivel nacional.',
+        'ByEasy es una innovadora herramienta que rastrea, reúne y ofrece la información sobre la actividad parlamentaria relacionada con los Objetivos de Desarrollo Sostenible.',
     },
     {
       property: 'og:site_name',
-      content: 'Parlamentp2030',
+      content: 'ByEasy',
     },
   ],
   STYLES: {
@@ -126,91 +122,91 @@ export default {
         shortname: 'ODS 1',
         color: '#eb1c2d',
         image: 'ods-1.svg',
-        orgs_logos: ['caritas.png'],
+        orgs_logos: [],
       },
       'ODS 2 Hambre cero': {
         shortname: 'ODS 2',
         color: '#d3a029',
         image: 'ods-2.svg',
-        orgs_logos: ['fao.png'],
+        orgs_logos: [],
       },
       'ODS 3 Salud y bienestar': {
         shortname: 'ODS 3',
         color: '#4c9f38',
         image: 'ods-3.svg',
-        orgs_logos: ['salud_por_der.png', 'isglobal.png'],
+        orgs_logos: [],
       },
       'ODS 4 Educación de calidad': {
         shortname: 'ODS 4',
         color: '#c52333',
         image: 'ods-4.svg',
-        orgs_logos: ['cmi.png'],
+        orgs_logos: [],
       },
       'ODS 5 Igualdad de género': {
         shortname: 'ODS 5',
         color: '#ed4135',
         image: 'ods-5.svg',
-        orgs_logos: ['cedawsombra.png', 'coordinadora.png', 'fpfe_g.png'],
+        orgs_logos: [],
       },
       'ODS 6 Agua limpia y saneamiento': {
         shortname: 'ODS 6',
         color: '#00aed9',
         image: 'ods-6.svg',
-        orgs_logos: ['catedra-aquae.png', 'ongawa.png'],
+        orgs_logos: [],
       },
       'ODS 7 Energía asequible y no contaminante': {
         shortname: 'ODS 7',
         color: '#fdb713',
         image: 'ods-7.svg',
-        orgs_logos: ['esf.png'],
+        orgs_logos: [],
       },
       'ODS 8 Trabajo decente y crecimiento económico': {
         shortname: 'ODS 8',
         color: '#8f1838',
         image: 'ods-8.svg',
-        orgs_logos: ['ccoo.png'],
+        orgs_logos: [],
       },
       'ODS 9 Industria, innovación e infraestructura': {
         shortname: 'ODS 9',
         color: '#f06a38',
         image: 'ods-9.svg',
-        orgs_logos: ['foretica.png'],
+        orgs_logos: [],
       },
       'ODS 10 Reducción de las desigualdades': {
         shortname: 'ODS 10',
         color: '#dd1367',
         image: 'ods-10.svg',
-        orgs_logos: ['congde.png', 'caritas.png'],
+        orgs_logos: [],
       },
       'ODS 11 Ciudades y comunidades sostenibles': {
         shortname: 'ODS 11',
         color: '#f69c39',
         image: 'ods-11.svg',
-        orgs_logos: ['idl_uam.png', 'itgespub.png'],
+        orgs_logos: [],
       },
       'ODS 12 Producción y consumo responsables': {
         shortname: 'ODS 12',
         color: '#cf8d2a',
         image: 'ods-12.svg',
-        orgs_logos: ['hispacoop.png'],
+        orgs_logos: [],
       },
       'ODS 13 Acción por el clima': {
         shortname: 'ODS 13',
         color: '#48773e',
         image: 'ods-13.svg',
-        orgs_logos: ['wwf.png'],
+        orgs_logos: [],
       },
       'ODS 14 Vida submarina': {
         shortname: 'ODS 14',
         color: '#007dbc',
         image: 'ods-14.svg',
-        orgs_logos: ['oceana.png'],
+        orgs_logos: [],
       },
       'ODS 15 Vida de ecosistemas terrestres': {
         shortname: 'ODS 15',
         color: '#5cb84d',
         image: 'ods-15.svg',
-        orgs_logos: ['greenpeace.png'],
+        orgs_logos: [],
       },
       'ODS 16 Paz, justicia e instituciones sólidas': {
         shortname: 'ODS 16',
@@ -222,10 +218,10 @@ export default {
         shortname: 'ODS 17',
         color: '#183668',
         image: 'ods-17.svg',
-        orgs_logos: ['mauec.png'],
+        orgs_logos: [],
       },
       'no-topic': {
-        shortname: 'Sin relación con la Agenda2030',
+        shortname: 'Sin relación con la Agenda 2030',
       },
     },
     subtopics: {

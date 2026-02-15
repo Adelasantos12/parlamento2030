@@ -14,10 +14,10 @@
             <p class="u-padding-top-4">
               Esto puede deberse a que la iniciativa no tiene relación directa
               con la Agenda 2030 y sus ODS o que aún no han sido procesados los
-              últimos datos del Congreso de los Diputados. Accede nuevamente en
+              últimos datos del Parlamento. Accede nuevamente en
               unos días para comprobar si ya se ha actualizado o suscríbete a
               una alerta personalizada para recibir en tu mail todas las
-              actualizaciones del Congreso.
+              actualizaciones del Parlamento.
             </p>
             <p>
               Encuentra
@@ -35,7 +35,7 @@
             <h1 class="u-text-th4 u-margin-bottom-4">{{ initiative.title }}</h1>
             <div class="o-grid">
               <div class="o-grid__col u-12 u-5@sm u-text-center u-text-left@sm">
-                <tipi-initiative-meta :initiative="initiative" />
+                <byeasy-initiative-meta :initiative="initiative" />
               </div>
               <div
                 class="o-grid__col u-12 u-7@sm u-text-left u-text-center u-text-right@sm"
@@ -45,7 +45,7 @@
                   :id="initiative.id"
                   :isAnswer="initiative.initiative_type_alt == 'Respuesta'"
                 ></ConversationLink>
-                <tipi-congress-link :url="initiative.url"></tipi-congress-link>
+                <byeasy-congress-link :url="initiative.url"></byeasy-congress-link>
               </div>
             </div>
 
@@ -53,16 +53,16 @@
               class="o-grid u-padding-top-4 u-border-top u-border-bottom u-margin-bottom-4"
             >
               <div class="o-grid__col o-grid__col--fill">
-                <tipi-text
+                <byeasy-text
                   meta="Tipo de acto parlamentario"
                   :value="initiative.initiative_type_alt"
                 />
               </div>
               <div class="o-grid__col u-12 u-3@sm">
-                <tipi-text meta="Referencia" :value="initiative.reference" />
+                <byeasy-text meta="Referencia" :value="initiative.reference" />
               </div>
               <div class="o-grid__col u-12 u-3@sm">
-                <tipi-text meta="Registro" :value="formattedDate" />
+                <byeasy-text meta="Registro" :value="formattedDate" />
               </div>
             </div>
             <div class="o-grid u-padding-top-4 u-margin-bottom-4">
@@ -74,7 +74,7 @@
                 "
                 v-if="initiative.authors.length"
               >
-                <tipi-text
+                <byeasy-text
                   meta="Autor"
                   :value="initiative.authors"
                   type="parliamentarygroup"
@@ -85,7 +85,7 @@
                 class="o-grid__col u-12 u-8@sm"
                 v-if="initiative.deputies.length"
               >
-                <tipi-text
+                <byeasy-text
                   class="c-text__list--deputies"
                   meta="Diputada/o"
                   :value="initiative.deputies"
@@ -102,7 +102,7 @@
                 <h4 id="related" class="u-margin-bottom-4">
                   Iniciativas relacionadas
                 </h4>
-                <tipi-results
+                <byeasy-results
                   :initiatives="initiative.related"
                   :topicsStyles="styles.topics"
                 />
@@ -138,7 +138,7 @@
                 </div>
               </template>
               <template #tab-1>
-                <tipi-topics
+                <byeasy-topics
                   class="u-hide u-block@md"
                   meta="ODS tratados"
                   :topics="getTopics()"
@@ -152,7 +152,7 @@
         </div>
 
         <div class="u-hide@md">
-          <tipi-topics
+          <byeasy-topics
             meta="ODS tratados"
             :topics="getTopics()"
             :tags="getTags()"
@@ -166,7 +166,7 @@
             <h4 id="related" class="u-margin-bottom-4">
               Iniciativas relacionadas
             </h4>
-            <tipi-results
+            <byeasy-results
               :initiatives="initiative.related"
               :topicsStyles="styles.topics"
             />
@@ -175,7 +175,7 @@
       </div>
     </div>
     <div v-else class="o-container o-section u-margin-bottom-10">
-      <tipi-loader
+      <byeasy-loader
         title="Cargando datos"
         subtitle="Puede llevar unos segundos"
       />
@@ -189,13 +189,13 @@ import { useRoute } from 'vue-router';
 import { useHead } from '@unhead/vue';
 import { format } from 'date-fns/format';
 import {
-  TipiCongressLink,
-  TipiText,
-  TipiTopics,
-  TipiInitiativeMeta,
-  TipiResults,
-  TipiLoader,
-} from '@politicalwatch/tipi-uikit';
+  ByEasyCongressLink,
+  ByEasyText,
+  ByEasyTopics,
+  ByEasyInitiativeMeta,
+  ByEasyResults,
+  ByEasyLoader,
+} from '@/byeasy-uikit';
 
 import api from '@/api';
 import config from '@/config';
@@ -217,8 +217,8 @@ const errors = ref([]);
 
 const headTitle = computed(() => {
   return initiative.value?.title
-    ? `${initiative.value.title} - Parlamento2030`
-    : 'Parlamento2030';
+    ? `${initiative.value.title} - ByEasy`
+    : 'ByEasy';
 });
 
 useHead({

@@ -109,7 +109,7 @@
       </div>
       <div class="o-grid__col u-12 u-6@sm u-padding-bottom-4">
         <div class="c-select-label u-block">
-          <label for="author_deputies">Diputado/a</label>
+          <label for="author_deputies">Parlamentario/a</label>
           <multiselect
             selectedLabel="Seleccionado"
             selectLabel=""
@@ -128,7 +128,7 @@
           class="u-text-tbody2"
           v-if="store.getDeputyByName(formData.deputy)"
           :to="{
-            path: `/diputados/${store.getDeputyByName(formData.deputy).id}`,
+            path: `/parlamentarios/${store.getDeputyByName(formData.deputy).id}`,
           }"
         >
           ¿Quieres ver el perfil de {{ formData.deputy }}?
@@ -280,7 +280,7 @@ import { VueDatePicker } from '@vuepic/vue-datepicker';
 import '@vuepic/vue-datepicker/dist/main.css';
 import Multiselect from 'vue-multiselect';
 import { Icon } from '@iconify/vue';
-import { Utils } from '@politicalwatch/tipi-uikit';
+import { Utils } from '@/byeasy-uikit';
 import { format } from "date-fns";
 import { es } from "date-fns/locale";
 

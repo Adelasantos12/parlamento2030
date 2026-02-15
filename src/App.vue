@@ -2,7 +2,7 @@
   <div id="app">
     <transition name="fade" mode="out-in">
       <div>
-        <TipiNavbar
+        <ByEasyNavbar
           pre-image="/img/multicolor.jpg"
           :links="MENU"
           :disclaimerLink="DISCLAIMER"
@@ -19,7 +19,7 @@
 
 <script setup>
 import { onMounted } from 'vue';
-import { TipiNavbar } from '@politicalwatch/tipi-uikit';
+import { ByEasyNavbar } from '@/byeasy-uikit';
 
 import config from '@/config';
 import { useParliamentStore } from '@/stores/parliament';
